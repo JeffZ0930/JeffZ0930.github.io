@@ -15,8 +15,8 @@ My Curriculum Vitae can be found [here](https://JeffZ0930.github.io/files/phd_CV
 
 News
 ------
-- 12/2026: Presented our work __SWE-RedAgent__ at the Amazon Bug Bounty Event IPC 2026! 
-- 12/2026: Our work __SWE-RedAgent__ is accepted at ICLR 2027! See you in San Francisco again!
+- 12/2026: Presented our work [SWE-RedAgent](https://openreview.net/forum?id=Hw4XpEKH4C) at the Amazon Bug Bounty Event IPC 2026! 
+- 12/2026: Our work [SWE-RedAgent](https://openreview.net/forum?id=Hw4XpEKH4C) is accepted at ICLR 2027! See you in San Francisco again!
 - 04/2026: Our work [ReCAP](https://arxiv.org/abs/2603.23559) is accepted at ICML 2026!
 - 09/2025: Our work [Revelio](https://doi.ieeecomputersociety.org/10.1109/SP63933.2026.00030) is accepted at IEEE S&P 2026! See you in San Francisco!
 - 09/2025: [PurpCode](https://github.com/purpcode-uiuc/purpcode) is accepted at NeurIPS 2025!
