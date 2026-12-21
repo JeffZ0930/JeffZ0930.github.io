@@ -8,6 +8,10 @@ author_profile: true
 The * sign stands for co-first authors (equal contribution). 
 You can also find the publications on my [Google Scholar page](https://scholar.google.com/citations?hl=en&user=jNO4EbUAAAAJ). 
 
+- **[ICLR 2027] SWE-RedAgent: Adaptive Red-Teaming of Coding Agents via Utility-Preserving Vulnerability Injection**<br>
+__Haoyu Zhai__, Xinzhuo Li, Xiaona Zhou, Zhe Wang, Yifeng Ding, Nirav Diwan, Ismini Lourentzou, Lingming Zhang, Gang Wang<br>
+The 15th International Conference on Learning Representations, 2027
+
 - **[ICML 2026] CAPTCHA Solving for Native GUI Agents: Automated Reasoning-Action Data Generation and Self-Corrective Training**<br>
 Yuxi Chen, __Haoyu Zhai__, Chenkai Wang, Rui Yang, Lingming Zhang, Gang Wang, Huan Zhang<br>
 The 43rd International Conference on Machine Learning, 2026

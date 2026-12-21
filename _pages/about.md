@@ -15,6 +15,8 @@ My Curriculum Vitae can be found [here](https://JeffZ0930.github.io/files/phd_CV
 
 News
 ------
+- 12/2026: Presented our work __SWE-RedAgent__ at the Amazon Bug Bounty Event IPC 2026! 
+- 12/2026: Our work __SWE-RedAgent__ is accepted at ICLR 2027! See you in San Francisco again!
 - 04/2026: Our work [ReCAP](https://arxiv.org/abs/2603.23559) is accepted at ICML 2026!
 - 09/2025: Our work [Revelio](https://doi.ieeecomputersociety.org/10.1109/SP63933.2026.00030) is accepted at IEEE S&P 2026! See you in San Francisco!
 - 09/2025: [PurpCode](https://github.com/purpcode-uiuc/purpcode) is accepted at NeurIPS 2025!
@@ -23,6 +25,10 @@ News
 
 Publications
 ------
+- **[ICLR 2027] SWE-RedAgent: Adaptive Red-Teaming of Coding Agents via Utility-Preserving Vulnerability Injection**<br>
+__Haoyu Zhai__, Xinzhuo Li, Xiaona Zhou, Zhe Wang, Yifeng Ding, Nirav Diwan, Ismini Lourentzou, Lingming Zhang, Gang Wang<br>
+The 15th International Conference on Learning Representations, 2027
+
 - **[ICML 2026] CAPTCHA Solving for Native GUI Agents: Automated Reasoning-Action Data Generation and Self-Corrective Training**<br>
 Yuxi Chen, __Haoyu Zhai__, Chenkai Wang, Rui Yang, Lingming Zhang, Gang Wang, Huan Zhang<br>
 The 43rd International Conference on Machine Learning, 2026
