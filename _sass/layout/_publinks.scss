@@ -1,0 +1,34 @@
+/* ==========================================================================
+   PUBLICATION LINKS
+   Small outlined buttons, e.g. [Paper](url){: .pub-link}
+   ========================================================================== */
+
+.page__content a.pub-link,
+.archive a.pub-link {
+  display: inline-block;
+  margin: 0.4em 0.35em 0 0;
+  padding: 0.2em 0.7em;
+  border: 1px solid var(--global-dark-border-color);
+  border-radius: $border-radius;
+  font-size: $type-size-6;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+
+  &,
+  &:visited {
+    color: var(--global-text-color);
+  }
+
+  &:hover,
+  &:focus {
+    border-color: var(--global-text-color);
+    background-color: var(--global-text-color);
+    color: var(--global-bg-color);
+    text-decoration: none;
+  }
+
+  i {
+    margin-right: 0.35em;
+  }
+}
