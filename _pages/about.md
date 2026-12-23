@@ -43,6 +43,7 @@ The 47th IEEE Symposium on Security and Privacy, 2026<br>
 - **[NeurIPS 2025] PurpCode: Reasoning for Safer Code Generation**<br>
 Jiawei Liu<sup>*</sup>, Nirav Diwan<sup>*</sup>, Zhe Wang<sup>*</sup>, __Haoyu Zhai__, Xiaona Zhou, Kiet A. Nguyen, Tianjiao Yu, Muntasir Wahed, Yinlin Deng, Hadjer Benkraouda, Yuxiang Wei, Lingming Zhang, Ismini Lourentzou, Gang Wang<br>
 The 39th Annual Conference on Neural Information Processing Systems, 2025<br>
+[<i class="fas fa-file-alt" aria-hidden="true"></i>Paper](https://arxiv.org/abs/2507.19060){: .pub-link}
 [<i class="fab fa-github" aria-hidden="true"></i>Code](https://github.com/purpcode-uiuc/purpcode){: .pub-link}
 
 - **[SOUPS 2025] Can You Walk Me Through It? Explainable SMS Phishing Detection using LLM-based Agents**<br>
